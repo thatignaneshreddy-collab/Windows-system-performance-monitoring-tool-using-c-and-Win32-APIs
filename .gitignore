@@ -1,0 +1,11 @@
+# Executables
+*.exe
+
+# Object files
+*.o
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
